@@ -1,0 +1,10 @@
+# Hanya kode website + dataset yang di-upload
+Jurnal/
+output/
+*.xlsx
+*.pptx
+~$*
+HalamanKosong.ipynb
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

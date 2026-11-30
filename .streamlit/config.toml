@@ -1,0 +1,4 @@
+[theme]
+# Ungu sebagai warna utama, supaya tidak tertukar dengan warna kelas di grafik
+# (biru = tidak depresi, oranye = depresi).
+primaryColor = "#6a4ce2"

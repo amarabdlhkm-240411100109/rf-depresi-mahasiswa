@@ -1,0 +1,7 @@
+# Paket untuk app ini. streamlit sengaja tidak ditulis: di Streamlit in Snowflake (container runtime)
+# streamlit sudah terpasang. Untuk menjalankan di laptop, streamlit>=1.50 juga perlu terpasang.
+# scikit-learn dikunci ke versi yang dipakai notebook supaya model sama persis.
+scikit-learn==1.5.1
+pandas>=2.0
+numpy>=1.26
+plotly>=5.24
